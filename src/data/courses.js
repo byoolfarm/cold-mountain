@@ -217,7 +217,7 @@ export const COURSES = [
     tag: "Specialised",
     tagStyle: "dark",
     duration: "15 Days · Specialised",
-    dates: "3/07/2027 - 17/07/2027",
+    dates: "3/01/2027 - 17/01/2027",
     desc: "Take full control of your ceramic practice by mastering the alchemy of the kiln and glaze chemistry.",
     landingPointers: [
       "Master glaze alchemy from scratch",
