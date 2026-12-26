@@ -191,6 +191,20 @@ export default function FaqSection() {
           </p>
         </FaqItem>
 
+        {/* ── 19 ──────────────────────────────────────────────────────────── */}
+        <FaqItem question="Do we have regular power cuts being in the mountains?">
+          <p className="text-white/55">
+            One monthly scheduled power cut happens through the electricity department—we generally know about it in the morning of the cut, and power returns by 5:00–5:30 PM. In the occasional windy or stormy weather, we do have overnight cuts, so keeping phones and power banks charged is a good little habit up here.
+          </p>
+        </FaqItem>
+
+        {/* ── 20 ──────────────────────────────────────────────────────────── */}
+        <FaqItem question="Are there student discounts?">
+          <p className="text-white/55">
+            Yes! Students of Byool Farm get 30% off on our menu and events.
+          </p>
+        </FaqItem>
+
       </div>
 
       {/* Bottom CTA */}
