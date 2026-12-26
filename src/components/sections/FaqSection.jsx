@@ -199,9 +199,9 @@ export default function FaqSection() {
         </FaqItem>
 
         {/* ── 20 ──────────────────────────────────────────────────────────── */}
-        <FaqItem question="Are there student discounts?">
+        <FaqItem question="Can we participate in the events?">
           <p className="text-white/55">
-            Yes! Students of Byool Farm get 30% off on our menu and events.
+            Yes, of course! You are welcome to join in, and as a special perk, in house students get 30% off on all events and menu items.
           </p>
         </FaqItem>
 
